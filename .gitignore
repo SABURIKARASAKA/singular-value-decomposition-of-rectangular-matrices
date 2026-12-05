@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+bench_error_vs_rank.png
+bench_rank.png
+bench_size.png
+matrix_completion_results.png
