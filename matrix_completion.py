@@ -129,7 +129,7 @@ def plot_results(res_exact: dict, res_rsvd: dict, res_hard: dict, baseline_rmse:
     ax.axhline(baseline_rmse, color="gray", ls="-.", label=f"Baseline (mean) = {baseline_rmse:.3f}")
     ax.set_xlabel("Итерация")
     ax.set_ylabel("Test RMSE (скрытые рейтинги)")
-    ax.set_title("Восстановление матрицы (90% пропусков)")
+    ax.set_title("Восстановление матрицы рейтингов")
     ax.grid(True, alpha=0.3)
     ax.legend()
 
